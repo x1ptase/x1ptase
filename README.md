@@ -4,8 +4,6 @@
    > ^ <       > ^ <       > ^ <       > ^ <       > ^ <       > ^ <       > ^ <       > ^ <  
 ```
 
-Generative AI Engineer | RAG, LLMs, AI Agents
-
 #### Contact me:
 - [LinkedIn](https://www.linkedin.com/in/x1ptase)
 
