@@ -8,13 +8,7 @@
 - [LinkedIn](https://www.linkedin.com/in/x1ptase)
 
 #### Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+<img src="assets/badges/cisco.svg" height="28" alt="Cisco"> <img src="assets/badges/wireshark.svg" height="28" alt="Wireshark"> <img src="assets/badges/linux.svg" height="28" alt="Linux"> <img src="assets/badges/python.svg" height="28" alt="Python"> <img src="assets/badges/bash.svg" height="28" alt="Bash"> <img src="assets/badges/powershell.svg" height="28" alt="PowerShell"> <img src="assets/badges/splunk.svg" height="28" alt="Splunk"> <img src="assets/badges/elastic.svg" height="28" alt="Elastic"> <img src="assets/badges/docker.svg" height="28" alt="Docker"> <img src="assets/badges/aws.svg" height="28" alt="AWS">
+
 
 <a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
